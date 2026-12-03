@@ -30,18 +30,18 @@
 ### 🔨 Currently building
 
 <!-- CURRENTLY-BUILDING:START -->
+- [sako-terminal-theme](https://github.com/Sako404/sako-terminal-theme) — Three-line Fish + Starship prompt in the SAKO colours, with a safe, portable installer for Konsole, Kitty, Alacritty and WezTerm.
 - [sako-brain](https://github.com/Sako404/sako-brain) — SAKO Brain — Structured Augmented Knowledge Orchestrator. Open-source, local-first knowledge system for organizing projects, decisions, context and AI-assisted workflows. Markdown is the source of truth.
-- [sako-terminal-theme](https://github.com/Sako404/sako-terminal-theme) — SAKO Terminal Theme — Fish + Starship prompt with a portable, safe installer. Build • Automate • Solve
 <!-- CURRENTLY-BUILDING:END -->
 
 ### 🌱 Latest projects
 
 <!-- LATEST-PROJECTS:START -->
-- [sako-terminal-theme](https://github.com/Sako404/sako-terminal-theme) — SAKO Terminal Theme — Fish + Starship prompt with a portable, safe installer. Build • Automate • Solve
+- [sako-os-theme](https://github.com/Sako404/sako-os-theme) — A consistent dark look for CachyOS and KDE Plasma 6, from boot screen to terminal, managed by SAKO Theme Manager with reviewable, reversible changes.
+- [sako-terminal-theme](https://github.com/Sako404/sako-terminal-theme) — Three-line Fish + Starship prompt in the SAKO colours, with a safe, portable installer for Konsole, Kitty, Alacritty and WezTerm.
 - [SAKO-Cinema-Theme](https://github.com/Sako404/SAKO-Cinema-Theme) — Cozy family-cinema theme for Jellyfin Web: navy, violet and neon artwork. One-line CSS install, optional sidebar layout, library artwork included.
 - [sako-brain](https://github.com/Sako404/sako-brain) — SAKO Brain — Structured Augmented Knowledge Orchestrator. Open-source, local-first knowledge system for organizing projects, decisions, context and AI-assisted workflows. Markdown is the source of truth.
 - [openttd-blueprint](https://github.com/Sako404/openttd-blueprint) — Reproducible cross-platform OpenTTD setup for logistics, industries and transport networks.
-- [hgv-hub](https://github.com/Sako404/hgv-hub) — Working-time, pay, and EU/tachograph compliance tracking for HGV drivers — solo PWA or self-hosted with a real backend.
 <!-- LATEST-PROJECTS:END -->
 
 _Both sections above update automatically — see [`.github/workflows/update-readme.yml`](.github/workflows/update-readme.yml)._
