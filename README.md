@@ -30,6 +30,7 @@
 ### 🔨 Currently building
 
 <!-- CURRENTLY-BUILDING:START -->
+- [sako-os-theme](https://github.com/Sako404/sako-os-theme) — A consistent dark look for CachyOS and KDE Plasma 6, from boot screen to terminal, managed by SAKO Theme Manager with reviewable, reversible changes.
 - [sako-terminal-theme](https://github.com/Sako404/sako-terminal-theme) — Three-line Fish + Starship prompt in the SAKO colours, with a safe, portable installer for Konsole, Kitty, Alacritty and WezTerm.
 - [sako-brain](https://github.com/Sako404/sako-brain) — SAKO Brain — Structured Augmented Knowledge Orchestrator. Open-source, local-first knowledge system for organizing projects, decisions, context and AI-assisted workflows. Markdown is the source of truth.
 <!-- CURRENTLY-BUILDING:END -->
